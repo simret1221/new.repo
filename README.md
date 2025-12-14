@@ -1,2 +1,2 @@
 # What is git?
-# How is gonna use git
+# How is gonna use git?
